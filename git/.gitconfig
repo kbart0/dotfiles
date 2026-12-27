@@ -1,0 +1,10 @@
+[user]
+        name = Kyle Bartosiak
+        email = kyle@kbart.org
+
+#[oh-my-zsh]
+#        hide-status = 1
+#        hide-info = 1
+
+[init]
+	defaultBranch = main
