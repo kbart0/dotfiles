@@ -118,3 +118,6 @@ alias mkdir="mkdir -v"
 alias vi="vim"
 alias chown="chown -v"
 alias chmod="chmod -v"
+
+# Fix for Proxmox LXC tab completion issue
+export LC_ALL=en_US.UTF-8
